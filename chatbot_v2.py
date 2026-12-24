@@ -1096,7 +1096,7 @@ def get_cursos():
                 "level": c.get("nivel", "Básico"),
                 "duration": duration,
                 "modality": ", ".join(c.get("modalidad", ["Presencial"])) if isinstance(c.get("modalidad"), list) else c.get("modalidad", "Presencial"),
-                "price": f"desde ${c.get('precio_desde', 1600)}" if c.get('precio_desde') else "desde $1,600",
+                "price": f"desde ${c.get('precio_desde')}" if c.get('precio_desde') is not None else "",
                 "emoji": c.get("emoji", "🚀"),
                 "color": c.get("color", "#00C9FF"),
                 "imgKey": img_key,
