@@ -107,6 +107,14 @@ KEYWORDS_RAG_FORZADO = [
     "cambiar horario", "cambio de grupo", "cambiar de grupo",
     "cuantos alumnos", "cuántos alumnos", "tamaño de grupo", "cupo",
     "cancelar", "dar de baja", "pausar",
+    # Preguntas de contenido académico: deben priorizar el RAG de syllabi,
+    # incluso cuando el clasificador detecta una intención comercial conocida.
+    "syllabus", "sylabus", "temario", "temarios", "contenido del curso",
+    "que se aprende", "qué se aprende", "que voy a aprender", "qué voy a aprender",
+    "que enseñan", "qué enseñan", "que se ve", "qué se ve",
+    "modulo", "módulo", "modulos", "módulos", "sesion", "sesión", "sesiones",
+    "objetivos de aprendizaje", "competencias", "proyecto final",
+    "plan de estudio", "plan de estudios", "temas del curso",
 ]
 
 def tiene_keyword_rag_forzado(mensaje):
